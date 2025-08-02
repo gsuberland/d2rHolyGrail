@@ -1,6 +1,12 @@
 CHANGELOG:
 
-v.2.4.2
+v.2.4.4-gsuberland
+ - Added option to include/exclude items found in sockets
+
+v.2.4.3-gsuberland
+ - Added sunder charms
+
+v.2.4.2-gsuberland
  - Added save file filters
 
 v.2.4.1
